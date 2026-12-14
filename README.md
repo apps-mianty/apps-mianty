@@ -1,4 +1,4 @@
-<h1 align="center">Salut, moi c'est Julien 👋</h1>
+<h1 align="center">Salut, moi c'est Julien LOUKOU 👋</h1>
 <h3 align="center">Développeur Full Stack · Next.js & Symfony</h3>
 
 <p align="center">
@@ -19,13 +19,13 @@ Je conçois des applications web de bout en bout : des interfaces **React / Next
 - 🌱 J'apprends actuellement **Rust** 🦀
 - 👯 Ouvert aux collaborations sur des projets web et open source
 - 💬 Parlez-moi de React, TypeScript, Symfony, API Platform ou Rust
-<!-- TODO : ajouter une ligne « 📍 Localisation » ou « ⚡ Fun fact » si tu le souhaites -->
+- 🌐 Mon site : [mianty.com](https://mianty.com)
 
 ## 🛠️ Langages & technologies
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css" alt="Frontend" />
 </p>
 
 ### Backend
@@ -35,11 +35,22 @@ Je conçois des applications web de bout en bout : des interfaces **React / Next
   <img src="https://img.shields.io/badge/API_Platform-38A9B4?style=for-the-badge&logo=api&logoColor=white" alt="API Platform" height="48" />
 </p>
 
-<!-- TODO : bases de données (ex. postgres,mysql,redis), DevOps (ex. docker,nginx), outils (ex. vscode,phpstorm) -->
+### Bases de données
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="Bases de données" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" height="48" />
+  <img src="https://img.shields.io/badge/NoSQL-4DB33D?style=for-the-badge&logo=databricks&logoColor=white" alt="NoSQL" height="48" />
+</p>
+
+### DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions" alt="DevOps" />
+</p>
 
 ### Outils
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github" alt="Outils" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,phpstorm" alt="Outils" />
 </p>
 
 ### 🌱 En apprentissage
@@ -60,8 +71,8 @@ Je conçois des applications web de bout en bout : des interfaces **React / Next
 
 ## 📫 Me contacter
 
-<!-- TODO : remplacer par tes vrais liens (LinkedIn, portfolio, email) -->
 <p>
+  <a href="https://mianty.com"><img src="https://img.shields.io/badge/Site_web-mianty.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="mianty.com" /></a>
   <a href="https://github.com/apps-mianty"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
